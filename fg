@@ -1,0 +1,8 @@
+echo "# fg" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/spenbil123-ux/fg.git
+git push -u origin main
+ff
